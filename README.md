@@ -144,3 +144,22 @@ curl "http://127.0.0.1:8000/favorites"
   ]
 }
 ```
+## Preview of API
+<img width="772" height="569" alt="image" src="https://github.com/user-attachments/assets/d0e4de57-5fa8-47ff-8694-6adcd9cbeee5" />
+
+## Preview of Movie search
+<img width="929" height="587" alt="image" src="https://github.com/user-attachments/assets/743b893e-4b6c-4b17-b0dc-02af933eb974" />
+
+## Preview of getting favourite movie 
+<img width="1060" height="600" alt="image" src="https://github.com/user-attachments/assets/9a19de94-5251-4bb8-a7b9-a81a2aa7847f" />
+
+## Preview of adding to favourite movies
+<img width="1284" height="580" alt="image" src="https://github.com/user-attachments/assets/bd159123-ac54-4635-a90d-bfca347897c1" />
+
+
+## -------  ------- THANK YOU ------------ ----------
+
+
+
+
+
